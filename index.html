@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pizza Cutt Inn | Best Pizza, Burgers, Shawarma & Broast</title>
+<meta name="description" content="Pizza Cutt Inn restaurant offering delicious pizza, burgers, shawarma and broast with quick WhatsApp ordering.">
+<style>
+body{
+margin:0;
+font-family:Arial, Helvetica, sans-serif;
+background:#f4f4f4;
+}
+
+/* HEADER */
+header{
+background:#800000;
+color:white;
+text-align:center;
+padding:25px;
+}
+header h1{
+margin:0;
+font-size:40px;
+}
+
+/* HERO */
+.hero{
+text-align:center;
+background:#eee;
+padding:20px;
+}
+.hero img{
+width:85%;
+max-width:750px;
+border-radius:10px;
+}
+
+/* MENU */
+.menu{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:20px;
+padding:30px;
+}
+
+/* CARD */
+.card{
+background:white;
+width:280px;
+border-radius:12px;
+overflow:hidden;
+box-shadow:0 5px 12px rgba(0,0,0,0.2);
+transition:0.3s;
+}
+.card:hover{
+transform:translateY(-6px);
+}
+.card img{
+width:100%;
+height:180px;
+object-fit:cover;
+}
+.card h2{
+background:#800000;
+color:white;
+margin:0;
+padding:10px;
+text-align:center;
+}
+.card p{
+margin:0;
+padding:8px 15px;
+border-bottom:1px solid #eee;
+}
+.price{
+float:right;
+color:#800000;
+font-weight:bold;
+}
+
+/* LOCATION */
+.location{
+text-align:center;
+background:white;
+padding:40px;
+}
+
+/* WHATSAPP BUTTON */
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:15px 20px;
+border-radius:50px;
+font-size:18px;
+text-decoration:none;
+box-shadow:0 4px 10px rgba(0,0,0,0.3);
+}
+
+/* FOOTER */
+footer{
+background:#800000;
+color:white;
+text-align:center;
+padding:15px;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Pizza Cutt Inn</h1>
+<p>Pizza | Burgers | Shawarma | Broast</p>
+</header>
+
+<section class="hero"></section>
+
+<section class="menu">
+
+<div class="card">
+<img src="pizza.jpeg">
+<h2>Pizzas</h2>
+<p>Chicken Tikka <span class="price">650</span></p>
+<p>Chicken Fajita <span class="price">650</span></p>
+<p>Chicken BBQ <span class="price">650</span></p>
+<p>Vegetable Pizza <span class="price">650</span></p>
+</div>
+
+<div class="card">
+<img src="burger.jpeg">
+<h2>Burgers</h2>
+<p>Zinger Burger <span class="price">399</span></p>
+<p>Pizza Burger <span class="price">450</span></p>
+<p>Beef Burger <span class="price">450</span></p>
+<p>Mighty Burger <span class="price">499</span></p>
+</div>
+
+<div class="card">
+<img src="shawarma.jpeg">
+<h2>Shawarma</h2>
+<p>Zinger Shawarma <span class="price">399</span></p>
+<p>Chicken Shawarma <span class="price">250</span></p>
+<p>Malai Boti Shawarma <span class="price">299</span></p>
+</div>
+
+<div class="card">
+<img src="broast.jpeg">
+<h2>Broast</h2>
+<p>Quarter Broast <span class="price">650</span></p>
+<p>Half Broast <span class="price">1100</span></p>
+<p>Full Broast <span class="price">2200</span></p>
+</div>
+
+</section>
+
+<!-- NEW MENU IMAGES ADDED HERE -->
+<div style="text-align:center; padding:20px; gap:20px; display:flex; justify-content:center; flex-wrap:wrap;">
+  <img src="menu1.jpeg" alt="Menu 1" width="400" height="320" style="object-fit:cover; display:block; border-radius:10px; margin:10px;">
+  <img src="menu2.jpeg" alt="Menu 2" width="400" height="320" style="object-fit:cover; display:block; border-radius:10px; margin:10px;">
+</div>
+
+<section class="location">
+<h2>Find Us</h2>
+<iframe
+src="https://www.google.com/maps?q=bhopalwala&output=embed"
+width="90%" height="300" style="border:0;">
+</iframe>
+</section>
+
+<footer>
+<p>Pizza Cutt Inn | Order Now on WhatsApp</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/923198558384?text=Hello%20Pizza%20Cutt%20Inn,%20I%20want%20to%20order" target="_blank">
+Order on WhatsApp
+</a>
+
+</body>
+</html>
